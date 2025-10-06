@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Batch10_JavaProgramming/Batch10_TestNg/src/test/java/testNgAnnotations">
+        <classes>
+            <class name="testNgAnnotations.Attributes">
+                <methods>
+                    <include name="Register"/>
+                    <exclude name="Login"/>
+                    <include name="Homepage"/>
+                    <include name="Category"/>
+                    <include name="Cart"/>
+                    <include name="Checkout"/>
+                    <include name="Order"/>
+                    <include name="Logout"/>
+                </methods>
+            </class>
+            <class name="testNgAnnotations.CrossBrowser">
+                <methods>
+                    <include name="login"/>
+                </methods>
+            </class>
+            <class name="testNgAnnotations.DataProviderExample">
+                <methods>
+                    <include name="login"/>
+                </methods></class>
+            <class name="testNgAnnotations.Login">
+                <methods>
+                    <include name="setup"/>
+                    <include name="teardown"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
